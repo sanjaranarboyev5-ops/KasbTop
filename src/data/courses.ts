@@ -1,0 +1,133 @@
+export interface CourseItem {
+  id: string;
+  categorySlug: string;
+  professionSlug: string;
+  title_uz: string;
+  provider_name: string;
+  description_uz: string;
+  duration_uz: string;
+  format_uz: string;
+  age_group_uz: string;
+  is_partner: boolean;
+  is_demo: boolean;
+}
+
+export const DEMO_COURSES: CourseItem[] = [
+  {
+    id: 'c1',
+    categorySlug: 'it',
+    professionSlug: 'dasturchi',
+    title_uz: "O'smirlar uchun Web dasturlash (HTML, CSS, JavaScript)",
+    provider_name: 'CodeStart Academy',
+    description_uz: "Noldan birinchi shaxsiy saytingiz va interaktiv o'yinlaringizni yaratishni o'rganasiz.",
+    duration_uz: '4 oy',
+    format_uz: 'Onlayn + jonli mentor',
+    age_group_uz: '13–18 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+  {
+    id: 'c2',
+    categorySlug: 'ijod',
+    professionSlug: 'grafik-dizayner',
+    title_uz: 'Grafik dizayn va Afisa yaratish asoslari',
+    provider_name: 'ArtLab Studio',
+    description_uz: 'Ranglar uyg‘unligi, tipografika, Figma va real tadbirlar uchun afisalar yasash amaliyoti.',
+    duration_uz: '3 oy',
+    format_uz: 'Oflayn (Toshkent) / Onlayn',
+    age_group_uz: '14–18 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+  {
+    id: 'c3',
+    categorySlug: 'tibbiyot',
+    professionSlug: 'shifokor',
+    title_uz: 'Tibbiyotga kirish: Biologiya va Kimyo chuqurlashtirilgan kursi',
+    provider_name: 'MedPrep Markazi',
+    description_uz: 'Tibbiyot universitetlariga tayyorlanuvchi maktab o‘quvchilari uchun tizimli mashg‘ulotlar.',
+    duration_uz: '6 oy',
+    format_uz: 'Oflayn va video darslar',
+    age_group_uz: '15–18 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+  {
+    id: 'c4',
+    categorySlug: 'tibbiyot',
+    professionSlug: 'stomatolog',
+    title_uz: 'Yosh Stomatolog maktabi: Anatomiya va amaliy mashqlar',
+    provider_name: 'MedPrep Markazi',
+    description_uz: 'Tish tuzilishi, kimyo asoslari va bo‘lajak stomatologlar uchun amaliy tanishtiruv moduli.',
+    duration_uz: '2 oy',
+    format_uz: 'Hafta oxiri amaliyoti',
+    age_group_uz: '14–18 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+  {
+    id: 'c5',
+    categorySlug: 'muhandislik',
+    professionSlug: 'robototexnik',
+    title_uz: 'Arduino va Robototexnika: Birinchi aqlli qurilmangiz',
+    provider_name: 'RoboTech Hub',
+    description_uz: 'Datchiklar, motorlar va C++ asoslarini o‘rganib, harakatlanuvchi robot yasaysiz.',
+    duration_uz: '3 oy',
+    format_uz: 'Oflayn laboratoriya',
+    age_group_uz: '13–17 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+  {
+    id: 'c6',
+    categorySlug: 'talim',
+    professionSlug: 'tarjimon',
+    title_uz: 'Akademik Ingliz tili va Tarjima amaliyoti',
+    provider_name: 'LinguaBridge',
+    description_uz: 'So‘z boyligi, matn tarjimasi va xalqaro imtihonlarga tayyorgarlik.',
+    duration_uz: '5 oy',
+    format_uz: 'Onlayn kichik guruh',
+    age_group_uz: '13–18 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+  {
+    id: 'c7',
+    categorySlug: 'biznes',
+    professionSlug: 'tadbirkor',
+    title_uz: 'Yosh Tadbirkor: G‘oyadan birinchi loyihagacha',
+    provider_name: 'BiznesMaktab',
+    description_uz: 'Moliyaviy savodxonlik, marketing va jamoa bilan kichik startap qurish o‘yini.',
+    duration_uz: '2 oy',
+    format_uz: 'Onlayn + amaliy loyiha',
+    age_group_uz: '14–18 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+  {
+    id: 'c8',
+    categorySlug: 'huquq',
+    professionSlug: 'advokat',
+    title_uz: 'Huquq asoslari va Notiqlik klubi',
+    provider_name: 'Adolat Akademiyasi',
+    description_uz: 'Fuqarolik huquqlari, dalillar bilan fikr bildirish va debat musobaqalari.',
+    duration_uz: '3 oy',
+    format_uz: 'Oflayn / Onlayn',
+    age_group_uz: '14–18 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+  {
+    id: 'c9',
+    categorySlug: 'tabiat',
+    professionSlug: 'ekolog',
+    title_uz: 'Yashil sayyora: Ekologiya va barqaror loyihalar',
+    provider_name: 'EcoLab Uzbekistan',
+    description_uz: 'Suv va havo tahlili, ekologik aksiyalar va tabiatni asrash amaliyoti.',
+    duration_uz: '2 oy',
+    format_uz: 'Gibrid',
+    age_group_uz: '13–18 yosh',
+    is_partner: true,
+    is_demo: true,
+  },
+];
